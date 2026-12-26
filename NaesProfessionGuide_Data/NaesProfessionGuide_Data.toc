@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Nae's Profession Guide - Data
+## Notes: Recipes, trainers, vendors and loot read in game. Loaded on demand by Nae's Profession Guide.
+## Notes-frFR: Recettes, entraîneurs, vendeurs et butins lus en jeu. Chargé à la demande par Nae's Profession Guide.
+## Author: Nae
+## Version: 0.1.0
+## LoadOnDemand: 1
+## Dependencies: NaesProfessionGuide
+## SavedVariables: NaesProfessionGuide_DataDB
+
+Store.lua

@@ -1,0 +1,37 @@
+## Interface: 16001
+## Title: Nae's Profession Guide
+## Notes: Levels a profession for the least gold, resale deducted, from prices read in game. Display only.
+## Notes-frFR: Monte un métier en dépensant le moins d'or possible, reventes déduites, avec les prix lus en jeu. Affichage seulement.
+## Notes-deDE: Levelt einen Beruf so günstig wie möglich, Verkäufe abgezogen, mit Preisen aus dem Spiel. Nur Anzeige.
+## Notes-esES: Sube una profesión gastando el mínimo oro, reventas descontadas, con precios leídos en el juego. Solo muestra.
+## Notes-esMX: Sube una profesión gastando el mínimo oro, reventas descontadas, con precios leídos en el juego. Solo muestra.
+## Notes-itIT: Sale una professione spendendo il minimo oro, rivendite dedotte, con prezzi letti in gioco. Solo visualizzazione.
+## Notes-ptBR: Sobe uma profissão gastando o mínimo de ouro, revendas descontadas, com preços lidos no jogo. Apenas exibição.
+## Notes-ruRU: Прокачка профессии за минимум золота с учётом продажи, по ценам из игры. Только отображение.
+## Author: Nae
+## Version: 0.1.0
+## SavedVariables: NaesProfessionGuideDB
+## SavedVariablesPerCharacter: NaesProfessionGuideCharDB
+## OptionalDeps: TradeSkillMaster, ForeverProfiteer, Auctionator
+
+Core\Util.lua
+Locales\Locales.lua
+Locales\enUS.lua
+Locales\frFR.lua
+Locales\deDE.lua
+Locales\esES.lua
+Locales\itIT.lua
+Locales\ptBR.lua
+Locales\ruRU.lua
+Core\Model.lua
+Core\Costs.lua
+Core\Optimizer.lua
+Core\Scheduler.lua
+Core\Prices.lua
+Core\Professions.lua
+Core\Scanner.lua
+Core\Planner.lua
+Core\Tracker.lua
+UI\Guide.lua
+UI\Tooltip.lua
+Init.lua
